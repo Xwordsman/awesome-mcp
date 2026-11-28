@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Finance & Crypto
+
+- [Dexra](https://awesome-mcp.com/en/servers/dexra) - Read-only Solana risk checks for tokens, wallets, liquidity pools, actual Orca LP positions and planned swaps, with reasons and coverage\. This public repository contains the stdio bridge, client configs and an optional Solana risk skill; the hosted Streamable HTTP endpoint is https://api\.dexra\.dev/mcp\. Analytical tools require a registered-account API key, including zero-credit describe\_address\. Only service\_stats and score\_performance are public reports without an account\. Setup: https://dexra\.dev/docs/mcp\. [Source](https://github.com/dexra-dev/mcp).
 
 ## Contributing
 
