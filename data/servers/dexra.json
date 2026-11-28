@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "dexra",
+  "title": "Dexra",
+  "description": "Read-only Solana risk checks for tokens, wallets, liquidity pools, actual Orca LP positions and planned swaps, with reasons and coverage. This public repository contains the stdio bridge, client configs and an optional Solana risk skill; the hosted Streamable HTTP endpoint is https://api.dexra.dev/mcp. Analytical tools require a registered-account API key, including zero-credit describe_address. Only service_stats and score_performance are public reports without an account. Setup: https://dexra.dev/docs/mcp.",
+  "repoUrl": "https://github.com/dexra-dev/mcp",
+  "category": "finance-crypto",
+  "tags": [
+    "solana",
+    "risk-analysis",
+    "defi"
+  ],
+  "npmPackage": "@dexra-dev/mcp"
+}
