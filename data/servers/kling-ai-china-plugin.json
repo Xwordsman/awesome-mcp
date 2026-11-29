@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "kling-ai-china-plugin",
+  "title": "Kling AI China MCP Plugin",
+  "description": "Hosted OAuth MCP plugin for image and video generation, reference workflows, Elements, and task tracking. Connects a China Kling account; generation uses that account’s credits. Endpoint: https://klingai.com/mcp/plugin.",
+  "repoUrl": "https://github.com/klingai-tech/claude-plugin-cn",
+  "category": "media-design",
+  "tags": [
+    "image-generation",
+    "video-generation",
+    "mcp",
+    "oauth",
+    "china"
+  ]
+}

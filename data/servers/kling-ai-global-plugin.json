@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "kling-ai-global-plugin",
+  "title": "Kling AI Global MCP Plugin",
+  "description": "Hosted OAuth MCP plugin for image and video generation, reference workflows, Elements, and task tracking. Connects a Global Kling account; generation uses that account’s credits. Endpoint: https://kling.ai/mcp/plugin.",
+  "repoUrl": "https://github.com/klingai-tech/claude-plugin",
+  "category": "media-design",
+  "tags": [
+    "image-generation",
+    "video-generation",
+    "mcp",
+    "oauth",
+    "global"
+  ]
+}
