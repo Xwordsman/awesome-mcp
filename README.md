@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Communication & Social
+
+- [SocialMediaScraper](https://awesome-mcp.com/en/servers/socialmediascraper-mcp) - SocialMediaScraper \(https://socialmediascraper\.org/\) is a social-data API for supported public research workflows\. This MIT Python stdio adapter provides offline operation discovery, schema inspection and request preview from a bundled 197-operation snapshot \(2026-11-23\.2\)\. It helps developers prepare bounded requests before deciding whether to retrieve live data\. Offline planning needs no API key; optional live execution requires the user's API key, prepaid balance, explicit paid opt-in and a configured process budget\. Defaults disable paid execution and set that budget to USD 0\. The process-local budget resets on restart and is not an account-wide spending cap; additional pages may be billable\. Coverage, availability and prices may change\. Python 3\.11\+, Git and uv are prerequisites; review the upstream README for setup and current limitations\. This local adapter is separate from the hosted six-tool OAuth MCP\. Website: https://socialmediascraper\.org/ \. Documentation: https://socialmediascraper\.org/docs/mcp \. Pricing: https://socialmediascraper\.org/pricing \. This metadata proposal does not assert client compatibility, curator review or security verification\. [Source](https://github.com/aistudio12/socialmediascraper-mcp).
 
 ## Contributing
 
