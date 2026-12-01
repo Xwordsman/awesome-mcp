@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "revenue-scout-mcp",
+  "title": "Revenue Scout MCP",
+  "description": "Hosted MCP server for reviewing saved sales leads and their original public posts. Connect with a Revenue Scout account and a scoped MCP key. Setup is documented at https://revenuescout.ai/product/agents.",
+  "repoUrl": "https://github.com/akii-technologies/revenue-scout-plugins",
+  "category": "productivity-work",
+  "tags": ["sales", "prospecting", "lead-discovery"]
+}
