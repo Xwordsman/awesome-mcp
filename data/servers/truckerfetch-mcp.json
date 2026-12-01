@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "slug": "truckerfetch-mcp",
+  "title": "TruckerFetch MCP",
+  "description": "U.S. motor-carrier research based on source-dated FMCSA operating authority and observed insurance filings. Hosted access uses OAuth and requires TruckerFetch Pro.",
+  "repoUrl": "https://github.com/truckerfetch/truckerfetch-mcp",
+  "category": "search-web",
+  "tags": [
+    "logistics",
+    "public-records"
+  ]
+}
