@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -11,6 +11,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## Developer Tools
 
+- [Aymu](https://awesome-mcp.com/en/servers/aymu) - Hosted MCP server for the Aymu library of Astro \+ Tailwind CSS website templates and standalone sections\. Search and preview designs from your coding agent, then install them into an Astro project with the Aymu CLI after a preflight and overwrite check\. OAuth 2\.1 sign-in; the server never writes to disk\. [Source](https://github.com/aymu-dev/aymu-agent-kit).
 - [Gemini Mcp 38d14e](https://awesome-mcp.com/en/servers/gemini-mcp-38d14e) - Google Gemini MCP - Use Google's visual, video and chat capabilities in your AI Assistant\. 14 tools, with setup config for Claude, Cursor and VS Code\. [Source](https://github.com/houtini-ai/gemini-mcp).
 - [Legivel](https://awesome-mcp.com/en/servers/legivel) - Markdown or saved templates in, typeset PDF out: tables, math, diagrams\. 100 free documents a month\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/mcp-community/legivel).
 - [Postbye](https://awesome-mcp.com/en/servers/postbye) - Postbye MCP server: cancellation letters, mailing addresses and how-to-cancel guides for 8,600\+ companies\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/postbye-team/postbye-mcp).
