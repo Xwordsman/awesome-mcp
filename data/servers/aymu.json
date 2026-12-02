@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "aymu",
+  "title": "Aymu",
+  "description": "Hosted MCP server for the Aymu library of Astro + Tailwind CSS website templates and standalone sections. Search and preview designs from your coding agent, then install them into an Astro project with the Aymu CLI after a preflight and overwrite check. OAuth 2.1 sign-in; the server never writes to disk.",
+  "repoUrl": "https://github.com/aymu-dev/aymu-agent-kit",
+  "category": "developer-tools",
+  "tags": [
+    "astro",
+    "tailwind css",
+    "website templates",
+    "remote",
+    "oauth"
+  ]
+}
