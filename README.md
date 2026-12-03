@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+9 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,14 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Communication & Social
+
+- [Audeo by Recordari](https://awesome-mcp.com/en/servers/audeo) - Hosted remote MCP server for Audeo by Recordari \(https://recordari\.ai/en/audeo\)\. It transcribes calls, meetings, email, WhatsApp and voice notes, extracts structured data including custom and dynamic fields, and exposes transcripts, summaries and that structured data so agents can search conversations and answer counts, filters and trends across calls\. Endpoint: https://api\.recordari\.ai/api/v1/mcp \(Streamable HTTP; API key or OAuth 2\.0 with PKCE and dynamic client registration\)\. Published in the MCP Registry as ai\.recordari/audeo\. Docs: https://docs\.recordari\.ai/en/guia-api/mcp-server\. [Source](https://github.com/recordari-labs/recordari-mcp/tree/main/audeo).
+
+## Productivity & Work
+
+- [Mitto by Recordari](https://awesome-mcp.com/en/servers/mitto) - Hosted remote MCP server for Mitto by Recordari \(https://recordari\.ai/en/mitto\)\. It gathers leads from ICP search, imported lists, Audeo contacts and LinkedIn activity, then runs email and voice campaigns from your own domain and number, with exclusions, hours and limits checked before every contact\. Voice agents always disclose they are AI\. Endpoint: https://api\.recordari\.ai/api/v1/mitto/mcp \(Streamable HTTP; API key or OAuth 2\.0 with PKCE and dynamic client registration\)\. Published in the MCP Registry as ai\.recordari/mitto\. Docs: https://docs\.recordari\.ai/en/mitto/guia-api/mcp\. [Source](https://github.com/recordari-labs/recordari-mcp/tree/main/mitto).
 
 ## Contributing
 
