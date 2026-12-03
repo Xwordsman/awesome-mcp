@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "mented",
+  "title": "Mented",
+  "description": "Remote MCP server (Streamable HTTP at https://app.trymented.com/mcp, no API key) with one read-only tool, check_site: checks whether a website is ready for AI agents and AI search (robots.txt rules for AI crawlers, sitemap, llms.txt, HTTPS, schema.org, pages that need JavaScript) and returns a score out of 100 with every fix to make, most important first. Website: https://trymented.com",
+  "repoUrl": "https://github.com/skillseedorg/mented-mcp",
+  "category": "search-web",
+  "tags": [
+    "seo",
+    "ai search",
+    "website audit",
+    "remote",
+    "streamable-http"
+  ]
+}
