@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "slug": "audeo",
+  "title": "Audeo by Recordari",
+  "description": "Hosted remote MCP server for Audeo by Recordari (https://recordari.ai/en/audeo). It transcribes calls, meetings, email, WhatsApp and voice notes, extracts structured data including custom and dynamic fields, and exposes transcripts, summaries and that structured data so agents can search conversations and answer counts, filters and trends across calls. Endpoint: https://api.recordari.ai/api/v1/mcp (Streamable HTTP; API key or OAuth 2.0 with PKCE and dynamic client registration). Published in the MCP Registry as ai.recordari/audeo. Docs: https://docs.recordari.ai/en/guia-api/mcp-server.",
+  "repoUrl": "https://github.com/recordari-labs/recordari-mcp/tree/main/audeo",
+  "category": "communication-social",
+  "tags": [
+    "remote",
+    "transcription",
+    "meetings",
+    "calls",
+    "conversation-intelligence",
+    "crm",
+    "streamable-http",
+    "oauth"
+  ]
+}

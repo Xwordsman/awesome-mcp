@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "slug": "mitto",
+  "title": "Mitto by Recordari",
+  "description": "Hosted remote MCP server for Mitto by Recordari (https://recordari.ai/en/mitto). It gathers leads from ICP search, imported lists, Audeo contacts and LinkedIn activity, then runs email and voice campaigns from your own domain and number, with exclusions, hours and limits checked before every contact. Voice agents always disclose they are AI. Endpoint: https://api.recordari.ai/api/v1/mitto/mcp (Streamable HTTP; API key or OAuth 2.0 with PKCE and dynamic client registration). Published in the MCP Registry as ai.recordari/mitto. Docs: https://docs.recordari.ai/en/mitto/guia-api/mcp.",
+  "repoUrl": "https://github.com/recordari-labs/recordari-mcp/tree/main/mitto",
+  "category": "productivity-work",
+  "tags": [
+    "remote",
+    "prospecting",
+    "outreach",
+    "email",
+    "voice-agents",
+    "linkedin",
+    "lead-generation",
+    "streamable-http",
+    "oauth"
+  ]
+}
