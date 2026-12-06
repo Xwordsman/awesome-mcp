@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "big-walk-guide",
+  "title": "Big Walk Guide",
+  "description": "Independent bilingual (English and Simplified Chinese) fan guide to Big Walk, the co-op puzzle game by House House. Read-only retrieval of 39 puzzle walkthroughs, sourced map coordinates, the five-tower order, co-op communication protocols, patch history and public achievement completion rates.",
+  "repoUrl": "https://github.com/szj2ys/big-walk-guide-kit",
+  "category": "search-web",
+  "tags": [
+    "game-guides",
+    "walkthrough",
+    "bilingual",
+    "read-only",
+    "co-op"
+  ]
+}
