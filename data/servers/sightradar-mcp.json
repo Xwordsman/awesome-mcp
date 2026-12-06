@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "slug": "sightradar-mcp",
+  "title": "SightRadar Face Recognition API MCP Server",
+  "description": "Official MCP server for the SightRadar face recognition API. Index event or library photos into a collection, find every photo of a person from one selfie, compare two faces, detect faces with bounding boxes and quality, and run batches of up to 1,000 photo URLs with signed webhooks. 39 tools in five permission groups. Runs as a hosted remote server with OAuth sign-in, or locally with an API key. MIT licensed.",
+  "repoUrl": "https://github.com/sightradar-hq/sightradar-mcp",
+  "category": "media-design",
+  "tags": [
+    "face recognition",
+    "face recognition api",
+    "face recognition mcp",
+    "face search",
+    "face comparison",
+    "face detection",
+    "computer vision",
+    "mcp server",
+    "remote mcp"
+  ],
+  "npmPackage": "sightradar-mcp"
+}
