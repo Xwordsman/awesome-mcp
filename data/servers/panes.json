@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "panes",
+  "title": "Panes",
+  "description": "Cloud Windows 11 computers for AI agents with native Microsoft Excel, Word, PowerPoint, PowerShell, desktop UI control, live browser takeover, and VM snapshots over Streamable HTTP MCP.",
+  "repoUrl": "https://github.com/logancsack/panes-office-workflows",
+  "category": "ai-agents-models",
+  "tags": ["windows", "excel", "office", "computer-use", "sandbox", "remote-mcp"]
+}
