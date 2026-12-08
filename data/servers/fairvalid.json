@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "fairvalid",
+  "title": "FairValid MCP",
+  "description": "Email verification and B2B contact discovery through an authenticated hosted MCP service. Account and OAuth or a scoped API key required. The public integration repository contains MIT client manifests and task skills; FairValid’s hosted verification service is proprietary. Workspaces share limited monthly free credits across web, API and connectors, with additional paid usage.",
+  "repoUrl": "https://github.com/moonlitnayeem/fairvalid-ai",
+  "category": "communication-social",
+  "tags": [
+    "email-verification",
+    "b2b-contacts",
+    "hosted-mcp"
+  ]
+}
