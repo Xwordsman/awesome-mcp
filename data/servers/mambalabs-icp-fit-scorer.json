@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-icp-fit-scorer",
+  "title": "ICP Fit Scorer MCP",
+  "description": "Scores a company against your ideal customer profile with weighted signals via Apify. Returns a 0 to 100 score, a tier, and a per-signal breakdown. Clay-ready output. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-icp-fit-scorer",
+  "category": "search-web",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-icp-fit-scorer"
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-gtm-suite",
+  "title": "Mamba Labs GTM Suite MCP",
+  "description": "One server exposing twenty one account-intelligence actors on Apify as tools: identity, firmographics, social presence, hiring, tech stack, job boards, funding, change feed, LinkedIn, signals, ICP scoring, and more. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-gtm-suite",
+  "category": "search-web",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-gtm-suite"
+}

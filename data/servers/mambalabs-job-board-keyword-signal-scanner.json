@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-job-board-keyword-signal-scanner",
+  "title": "Job Board Keyword Signal Scanner MCP",
+  "description": "Scans Greenhouse, Lever, Ashby, Workday, and Rippling for roles in any category via Apify. Clay-ready output. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-job-board-keyword-signal-scanner",
+  "category": "productivity-work",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-job-board-keyword-signal-scanner"
+}

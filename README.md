@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+17 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,22 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Search & Web
+
+- [Company Identity Resolver \(B3\) MCP](https://awesome-mcp.com/en/servers/mambalabs-company-identity-resolver) - Resolve any combination of company name, domain, or LinkedIn URL into one canonical identity tuple with per-field and overall confidence scores, returned as flat Clay-ready JSON\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-company-identity-resolver).
+- [Company Social Presence Mapper \(B4\) MCP](https://awesome-mcp.com/en/servers/mambalabs-company-social-presence-mapper) - Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-company-social-presence-mapper).
+- [Domain to LinkedIn URL Resolver MCP](https://awesome-mcp.com/en/servers/mambalabs-domain-to-linkedin-url-resolver) - Resolves a company domain or name to its LinkedIn company URL from public search results, with confidence scoring and optional firmographics from search snippets\. Never requests a LinkedIn page\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-domain-to-linkedin-url-resolver).
+- [Funding &amp; Press Signal Scanner \(C1\) MCP](https://awesome-mcp.com/en/servers/mambalabs-funding-press-signal-scanner) - Scan public news and press sources for a company's funding rounds, exec moves, product launches, and acquisitions by domain, returned as flat Clay-ready event JSON\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-funding-press-signal-scanner).
+- [GTM Signals Aggregator MCP](https://awesome-mcp.com/en/servers/mambalabs-gtm-signals-aggregator) - Combines hiring and tech stack detection into one composite GTM score via Apify\. Clay-ready output\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-gtm-signals-aggregator).
+- [Mamba Labs GTM Suite MCP](https://awesome-mcp.com/en/servers/mambalabs-gtm-suite) - One server exposing twenty one account-intelligence actors on Apify as tools: identity, firmographics, social presence, hiring, tech stack, job boards, funding, change feed, LinkedIn, signals, ICP scoring, and more\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-gtm-suite).
+- [ICP Fit Scorer MCP](https://awesome-mcp.com/en/servers/mambalabs-icp-fit-scorer) - Scores a company against your ideal customer profile with weighted signals via Apify\. Returns a 0 to 100 score, a tier, and a per-signal breakdown\. Clay-ready output\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-icp-fit-scorer).
+
+## Productivity & Work
+
+- [GTM Hiring Signal Scraper MCP](https://awesome-mcp.com/en/servers/mambalabs-gtm-hiring-signal-scraper) - Detects GTM hiring activity from company career pages via Apify\. Clay-ready output\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-gtm-hiring-signal-scraper).
+- [GTM Tech Stack Signal Enrichment MCP](https://awesome-mcp.com/en/servers/mambalabs-gtm-tech-stack-signal-scraper) - Detects CRM, sequencer, and marketing automation tools from a company's public website via Apify\. Clay-ready output\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-gtm-tech-stack-signal-scraper).
+- [Job Board Keyword Signal Scanner MCP](https://awesome-mcp.com/en/servers/mambalabs-job-board-keyword-signal-scanner) - Scans Greenhouse, Lever, Ashby, Workday, and Rippling for roles in any category via Apify\. Clay-ready output\. Runs Mamba Labs actors on Apify with your own Apify API token\. [Source](https://github.com/mambalabsdev/mcp-job-board-keyword-signal-scanner).
 
 ## Contributing
 
