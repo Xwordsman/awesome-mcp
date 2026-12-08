@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-company-social-presence-mapper",
+  "title": "Company Social Presence Mapper (B4) MCP",
+  "description": "Map a company domain to its official LinkedIn, X, Instagram, Facebook, and YouTube URLs plus follower counts, returned as flat Clay-ready JSON. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-company-social-presence-mapper",
+  "category": "search-web",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-company-social-presence-mapper"
+}

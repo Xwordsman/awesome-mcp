@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-gtm-tech-stack-signal-scraper",
+  "title": "GTM Tech Stack Signal Enrichment MCP",
+  "description": "Detects CRM, sequencer, and marketing automation tools from a company's public website via Apify. Clay-ready output. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-gtm-tech-stack-signal-scraper",
+  "category": "productivity-work",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-gtm-tech-stack-signal-scraper"
+}

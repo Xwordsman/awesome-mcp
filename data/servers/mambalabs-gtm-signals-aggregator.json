@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-gtm-signals-aggregator",
+  "title": "GTM Signals Aggregator MCP",
+  "description": "Combines hiring and tech stack detection into one composite GTM score via Apify. Clay-ready output. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-gtm-signals-aggregator",
+  "category": "search-web",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-gtm-signals-aggregator"
+}

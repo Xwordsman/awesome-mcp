@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "mambalabs-gtm-hiring-signal-scraper",
+  "title": "GTM Hiring Signal Scraper MCP",
+  "description": "Detects GTM hiring activity from company career pages via Apify. Clay-ready output. Runs Mamba Labs actors on Apify with your own Apify API token.",
+  "repoUrl": "https://github.com/mambalabsdev/mcp-gtm-hiring-signal-scraper",
+  "category": "productivity-work",
+  "tags": [
+    "apify",
+    "mamba labs",
+    "stdio"
+  ],
+  "npmPackage": "@mambalabsdev/mcp-gtm-hiring-signal-scraper"
+}
