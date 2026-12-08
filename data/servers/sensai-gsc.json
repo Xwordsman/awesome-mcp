@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "sensai-gsc",
+  "title": "SensAI GSC",
+  "description": "SensAI GSC (https://sensai.io/gsc/) is a free, MIT-licensed MCP server and CLI from SensAI for read-only access to Google Search Console: list properties, query search performance, export CSV, check sitemaps and inspect indexed URLs.",
+  "repoUrl": "https://github.com/sensai-academy/sensai-gsc",
+  "category": "search-web",
+  "tags": ["google-search-console", "seo", "search-analytics", "sensai"],
+  "npmPackage": "@sensaiio/gsc"
+}
