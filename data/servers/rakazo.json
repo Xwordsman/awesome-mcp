@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "rakazo",
+  "title": "Rakazo",
+  "description": "Send tasks to your Rakazo bots, read their replies, and answer follow-up questions.",
+  "repoUrl": "https://github.com/elie222/rakazo",
+  "category": "ai-agents-models",
+  "tags": ["rakazo", "delegation", "tasks"]
+}
