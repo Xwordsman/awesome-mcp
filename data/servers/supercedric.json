@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "supercedric",
+  "title": "Supercedric",
+  "description": "Remote MCP server (Streamable HTTP, OAuth sign-in) for Cedric, an AI agent that demos, onboards and trains on any software live on screen and by voice. An assistant can read how an organisation's demos are used, each session word for word and where visitors went, and send requests to the Cedric team.",
+  "repoUrl": "https://github.com/Supercedric-AI/supercedric-mcp",
+  "category": "productivity-work",
+  "tags": [
+    "productivity",
+    "sales",
+    "remote",
+    "oauth",
+    "streamable-http"
+  ]
+}
