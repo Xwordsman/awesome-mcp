@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "slf-guardian",
+  "title": "SLF Guardian",
+  "description": "Pre-action safety checks for AI agents. Six tools answer one question each before the agent acts: is this source code, npm or PyPI package, untrusted text, shell or SQL command, domain or website safe to proceed with? Each call returns a verdict, severity counts and structured findings so the agent can stop before executing. Remote streamable HTTP at https://mcp.slfguardian.com/mcp. No signup for the first 50 calls per IP per day, or a free API key with 50 calls; after that x402 pay-per-call at 0.005 to 0.05 USDC (tiered by tool) on Base. Static analysis only: nothing submitted is stored, only aggregate finding counts are kept.",
+  "repoUrl": "https://github.com/slfguardian/slf-guardian-mcp",
+  "category": "auth-security",
+  "tags": ["security", "agent-safety", "x402", "remote", "streamable-http"]
+}
