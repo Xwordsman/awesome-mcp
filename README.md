@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Communication & Social
+
+- [LinkedCamp](https://awesome-mcp.com/en/servers/linkedcamp-mcp) - Official remote MCP server for LinkedCamp, a LinkedIn and email outreach platform\. Run campaigns, triage replies in the unified inbox, manage leads and pull reports through 133 tools\. Hosted Streamable HTTP endpoint at https://mcp\.linkedcamp\.com/mcp with OAuth 2\.1 \(PKCE\) or API key sign-in\. Docs: https://docs\.linkedcamp\.com/mcp/overview [Source](https://github.com/LinkedCamp/linkedcamp-mcp).
 
 ## Contributing
 
