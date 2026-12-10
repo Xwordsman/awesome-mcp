@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "slug": "shapers-mcp",
+  "title": "Shapers MCP",
+  "description": "Discover engineers and research scientists through attributable public work across GitHub pull requests, OpenAlex and ORCID papers, USPTO patents, SBIR awards, and technical filings. Serves a Streamable HTTP endpoint at https://mcp.shapers.si/mcp (Official MCP Registry: si.shapers/shapers).",
+  "repoUrl": "https://github.com/Luca-Blight/shapers-mcp",
+  "category": "search-web",
+  "tags": [
+    "recruiting",
+    "talent-search",
+    "developer-search",
+    "research",
+    "github",
+    "sourcing"
+  ]
+}

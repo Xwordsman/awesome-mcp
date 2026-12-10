@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Search & Web
+
+- [Shapers MCP](https://awesome-mcp.com/en/servers/shapers-mcp) - Discover engineers and research scientists through attributable public work across GitHub pull requests, OpenAlex and ORCID papers, USPTO patents, SBIR awards, and technical filings\. Serves a Streamable HTTP endpoint at https://mcp\.shapers\.si/mcp \(Official MCP Registry: si\.shapers/shapers\)\. [Source](https://github.com/Luca-Blight/shapers-mcp).
 
 ## Contributing
 
