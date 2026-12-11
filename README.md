@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Communication & Social
+
+- [PostWharf](https://awesome-mcp.com/en/servers/postwharf) - Official hosted MCP server for PostWharf, a social media publishing tool\. Draft, schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, upload media, and read a delivery receipt for each network\. Hosted Streamable HTTP endpoint at https://mcp\.postwharf\.com/mcp with OAuth sign-in or a workspace API key as a Bearer token\. Free plan of 20 posts a month\. Docs: https://postwharf\.com/mcp [Source](https://github.com/rarora2026-gif/postwharf-mcp).
 
 ## Contributing
 
