@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "postwharf",
+  "title": "PostWharf",
+  "description": "Official hosted MCP server for PostWharf, a social media publishing tool. Draft, schedule and publish posts to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram, upload media, and read a delivery receipt for each network. Hosted Streamable HTTP endpoint at https://mcp.postwharf.com/mcp with OAuth sign-in or a workspace API key as a Bearer token. Free plan of 20 posts a month. Docs: https://postwharf.com/mcp",
+  "repoUrl": "https://github.com/rarora2026-gif/postwharf-mcp",
+  "category": "communication-social",
+  "tags": ["social-media", "scheduling", "publishing", "instagram", "tiktok", "remote"]
+}
