@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "botdirectory",
+  "title": "botdirectory.ai",
+  "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+  "repoUrl": "https://github.com/elie222/botdirectory.ai",
+  "category": "ai-agents-models",
+  "tags": ["botdirectory", "prompts", "agents"]
+}
