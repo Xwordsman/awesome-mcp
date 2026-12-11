@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "panes",
+  "title": "Panes",
+  "description": "Windows Server computers for AI agents with PowerShell, file transfer, screenshots, desktop control, live browser takeover and snapshots over Streamable HTTP MCP; desktop Microsoft Office runs on the 16 GB size with the user's eligible Microsoft 365 plan.",
+  "repoUrl": "https://github.com/logancsack/panes-office-workflows",
+  "category": "ai-agents-models",
+  "tags": ["windows", "excel", "office", "computer-use", "sandbox", "remote-mcp"]
+}
