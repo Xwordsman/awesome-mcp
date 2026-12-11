@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "dawloom",
+  "title": "Dawloom",
+  "description": "Free hosted MCP server at https://dawloom.com/mcp (Streamable HTTP, no sign-in). It converts Word, PDF, and other documents to Markdown, reads image metadata, checks whether an MCP server works, checks whether a site allows AI crawlers, checks a site before launch, checks a live app for common security mistakes, checks email setup (SPF and DMARC), and looks up Claude, GPT, and Gemini model prices and limits.",
+  "repoUrl": "https://github.com/dawloom/mcp",
+  "category": "file-systems-docs",
+  "tags": ["remote", "markdown", "document-conversion", "seo", "email", "security"]
+}

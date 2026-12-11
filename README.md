@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Files & Documents
+
+- [Dawloom](https://awesome-mcp.com/en/servers/dawloom) - Free hosted MCP server at https://dawloom\.com/mcp \(Streamable HTTP, no sign-in\)\. It converts Word, PDF, and other documents to Markdown, reads image metadata, checks whether an MCP server works, checks whether a site allows AI crawlers, checks a site before launch, checks a live app for common security mistakes, checks email setup \(SPF and DMARC\), and looks up Claude, GPT, and Gemini model prices and limits\. [Source](https://github.com/dawloom/mcp).
 
 ## Contributing
 
