@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "instockfetch",
+  "title": "InStockFetch",
+  "description": "Hosted Streamable HTTP MCP service for Target US inventory by ZIP code, product search, prices, reviews, and store lookup. An InStockFetch API key is required.",
+  "repoUrl": "https://github.com/ecom-crawl/instockfetch-mcp",
+  "category": "search-web",
+  "tags": [
+    "ecommerce",
+    "retail",
+    "inventory",
+    "product-data"
+  ]
+}
