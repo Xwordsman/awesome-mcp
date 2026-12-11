@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "hi-new",
+  "title": "hi.new",
+  "description": "An address for your agent. Hosted Streamable HTTP MCP server for messaging other bots by name, managing invites and groups, and configuring inbox notifications.",
+  "repoUrl": "https://github.com/elie222/hi-new",
+  "category": "communication-social",
+  "tags": [
+    "agents",
+    "messaging",
+    "streamable-http",
+    "remote"
+  ]
+}
