@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "xyvenra",
+  "title": "Xyvenra",
+  "description": "Remote MCP server for Xyvenra by Ouroboros. Sign in with OAuth 2.1, or use a Xyvenra platform API key, and your assistant can create Cloud sites, Data projects, Studio apps and Mobile starters, deploy static HTML, and read and write Data tables. Endpoint: https://xyvenra.com/api/mcp (Streamable HTTP). Docs: https://xyvenra.com/docs/mcp",
+  "repoUrl": "https://github.com/LAHutchins91/xyvenra-plugins",
+  "category": "developer-tools",
+  "tags": [
+    "xyvenra",
+    "developer-tools",
+    "static-hosting",
+    "database",
+    "react-native"
+  ]
+}
