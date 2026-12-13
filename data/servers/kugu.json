@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "kugu",
+  "title": "Kugu — App Store Screenshot Designer",
+  "description": "Generate 1320 × 2868 iPhone App Store screenshots from a public App Store link or three portrait captures. Kugu offers remote HTTP and local stdio connections. Generation runs on Kugu’s hosted service and costs $0.97 USD per image.",
+  "repoUrl": "https://github.com/musakurel/kugu-cli",
+  "category": "media-design",
+  "tags": ["app-store", "ios", "screenshots", "design"],
+  "npmPackage": "@kuguai/cli"
+}
