@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "lead-scorer",
+  "title": "Lead Scorer MCP",
+  "description": "Run B2B marketing and sales from your AI agent. Monitor posts and comments, schedule approved LinkedIn content, score prospects, and track sales opportunities through closing.",
+  "repoUrl": "https://github.com/nymphar-ai/lead-scorer-plugin",
+  "category": "productivity-work",
+  "tags": ["b2b-marketing", "sales", "crm", "linkedin", "lead-scoring"]
+}
