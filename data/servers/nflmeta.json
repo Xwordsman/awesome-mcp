@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "nflmeta",
+  "title": "NFLMeta",
+  "description": "Look up NFL scores, play-by-play, player statistics, rosters and injuries with read-only tools. Hosted access requires OAuth and a paid NFLMeta plan.",
+  "repoUrl": "https://github.com/philippebourdon/NFLMeta/tree/main/mcp-server",
+  "category": "search-web",
+  "tags": ["nfl", "american-football", "sports-data", "player-stats", "oauth"]
+}
