@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "slug": "fullenrich",
+  "title": "FullEnrich MCP Server",
+  "description": "Remote MCP server for FullEnrich, the B2B contact enrichment platform. Search B2B people and companies, enrich verified work emails and phone numbers through a waterfall of 20+ data providers, and export results. Hosted at https://mcp.fullenrich.com/mcp (Streamable HTTP) with OAuth 2.1 sign-in, no API key needed.",
+  "repoUrl": "https://github.com/FullEnrich/fullenrich-mcp",
+  "category": "productivity-work",
+  "tags": [
+    "sales",
+    "b2b",
+    "enrichment",
+    "contact data",
+    "remote",
+    "streamable-http",
+    "oauth"
+  ]
+}
