@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -15,6 +15,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 - [Legivel](https://awesome-mcp.com/en/servers/legivel) - Markdown or saved templates in, typeset PDF out: tables, math, diagrams\. 100 free documents a month\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/mcp-community/legivel).
 - [Postbye](https://awesome-mcp.com/en/servers/postbye) - Postbye MCP server: cancellation letters, mailing addresses and how-to-cancel guides for 8,600\+ companies\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/postbye-team/postbye-mcp).
 - [Singapore Proxy 89a96b](https://awesome-mcp.com/en/servers/singapore-proxy-89a96b) - A hosted MCP server that lets your AI agent browse the web as if it were on a Singapore mobile network\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/Xavierfok/singapore-proxy-mcp).
+- [TestMu Embody](https://awesome-mcp.com/en/servers/testmu-embody) - Hosted MCP server from TestMu AI where AI agents lease real machines by the minute: macOS VMs with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and real iPhones\. Agents look at the screen, tap, type and run commands, then release the machine, which is wiped\. The linked repository holds the docs, agent skills and setup CLI; the machine service itself is closed source\. [Source](https://github.com/LambdaTest/embody).
 - [Xhostd](https://awesome-mcp.com/en/servers/xhostd) - Agent-first hosting\. From Claude, Cursor, or Codex, your agent can create an app, push code, and deploy it to a live HTTPS URL, with managed… Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/xhostd/xhostd-sdk).
 
 ## AI, Agents & Models

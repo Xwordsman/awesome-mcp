@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "testmu-embody",
+  "title": "TestMu Embody",
+  "description": "Hosted MCP server from TestMu AI where AI agents lease real machines by the minute: macOS VMs with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and real iPhones. Agents look at the screen, tap, type and run commands, then release the machine, which is wiped. The linked repository holds the docs, agent skills and setup CLI; the machine service itself is closed source.",
+  "repoUrl": "https://github.com/LambdaTest/embody",
+  "category": "developer-tools",
+  "tags": ["mobile", "ios", "android", "macos", "sandbox", "remote-mcp"],
+  "npmPackage": "@testmuai/embody"
+}
