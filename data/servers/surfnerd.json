@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "surfnerd",
+  "title": "Surfnerd",
+  "description": "Ask your AI agent when and where to surf. Swell, wind, tide and the best surf windows for 7,000+ spots, at home or to find new spots when you travel. Remote MCP server at https://www.surfnerd.com/mcp (Streamable HTTP, OAuth).",
+  "repoUrl": "https://github.com/jorisderuiter/surfnerd-mcp",
+  "category": "productivity-work",
+  "tags": ["surf", "surfing", "surf-forecast", "waves", "swell", "wind", "tide", "weather", "marine", "ocean", "remote", "oauth"]
+}
