@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -11,6 +11,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## Developer Tools
 
+- [Extenshi](https://awesome-mcp.com/en/servers/extenshi) - Search Chrome, Firefox and Edge extensions by feature or store ID\. Compare permissions and security findings without installing the extensions, or scan a local build before publishing\. [Source](https://github.com/Extenshi-io/extenshi-io/tree/main/tools/extenshi-mcp).
 - [Gemini Mcp 38d14e](https://awesome-mcp.com/en/servers/gemini-mcp-38d14e) - Google Gemini MCP - Use Google's visual, video and chat capabilities in your AI Assistant\. 14 tools, with setup config for Claude, Cursor and VS Code\. [Source](https://github.com/houtini-ai/gemini-mcp).
 - [Legivel](https://awesome-mcp.com/en/servers/legivel) - Markdown or saved templates in, typeset PDF out: tables, math, diagrams\. 100 free documents a month\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/mcp-community/legivel).
 - [Postbye](https://awesome-mcp.com/en/servers/postbye) - Postbye MCP server: cancellation letters, mailing addresses and how-to-cancel guides for 8,600\+ companies\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/postbye-team/postbye-mcp).

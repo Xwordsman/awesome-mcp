@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "extenshi",
+  "title": "Extenshi",
+  "description": "Search Chrome, Firefox and Edge extensions by feature or store ID. Compare permissions and security findings without installing the extensions, or scan a local build before publishing.",
+  "repoUrl": "https://github.com/Extenshi-io/extenshi-io/tree/main/tools/extenshi-mcp",
+  "category": "developer-tools",
+  "tags": ["browser extensions", "chrome", "firefox", "edge", "permissions", "security"],
+  "npmPackage": "@extenshi/mcp"
+}
