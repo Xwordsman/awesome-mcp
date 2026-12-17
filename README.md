@@ -24,7 +24,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## Finance & Crypto
 
-- [Coil: stock market MCP server](https://awesome-mcp.com/en/servers/coil-stock-market) - Coil gives your AI agent judgment about the US stock market, not just prices\. It reads the market top-down: a regime gate that says trade, be selective or stand down, then sector rotation, scored leaders and each name's entry window\. Free tools need no key\. Read-only: Coil never places orders\. [Source](https://github.com/coiltrade/stock-market-mcp-server).
+- [Coil: stock market MCP server and API](https://awesome-mcp.com/en/servers/coil-stock-market) - Coil gives your AI agent judgment about the US stock market, not just prices\. It reads the market top-down: a regime gate that says trade, be selective or stand down, then sector rotation, scored leaders and each name's entry window\. Use it as an MCP server or an HTTP API; free tools need no key\. Read-only: Coil never places orders\. [Source](https://github.com/coiltrade/stock-market-mcp-server).
 
 ## Contributing
 
