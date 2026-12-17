@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Finance & Crypto
+
+- [Coil: stock market MCP server and API](https://awesome-mcp.com/en/servers/coil-stock-market) - Coil gives your AI agent judgment about the US stock market, not just prices\. It reads the market top-down: a regime gate that says trade, be selective or stand down, then sector rotation, scored leaders and each name's entry window\. Use it as an MCP server or an HTTP API; free tools need no key\. Read-only: Coil never places orders\. [Source](https://github.com/coiltrade/stock-market-mcp-server).
 
 ## Contributing
 
