@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "vodkagta-mcp",
+  "title": "Vodka GTA MCP",
+  "description": "Check a PC profile against VODKA hardware rules for GTA VI, look up GPU guides and troubleshoot performance issues. Analyze frame-time samples for 1% low FPS and hitch counts, or verify local file hashes with SHA-256.",
+  "repoUrl": "https://github.com/lpm-ai/vodkagta-mcp",
+  "category": "media-design",
+  "tags": ["gaming", "gpu", "frame-time-analysis", "sha256"],
+  "npmPackage": "vodkagta-mcp"
+}
