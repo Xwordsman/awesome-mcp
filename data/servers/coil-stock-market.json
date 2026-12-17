@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "slug": "coil-stock-market",
+  "title": "Coil: stock market MCP server",
+  "description": "Coil gives your AI agent judgment about the US stock market, not just prices. It reads the market top-down: a regime gate that says trade, be selective or stand down, then sector rotation, scored leaders and each name's entry window. Free tools need no key. Read-only: Coil never places orders.",
+  "repoUrl": "https://github.com/coiltrade/stock-market-mcp-server",
+  "category": "finance-crypto",
+  "tags": [
+    "stock market",
+    "market regime",
+    "stocks",
+    "ETFs",
+    "S&P 500",
+    "Nasdaq-100",
+    "sector rotation",
+    "market leaders",
+    "entry timing",
+    "stock scanner",
+    "technical analysis",
+    "trend",
+    "risk-on risk-off",
+    "point-in-time data",
+    "BTC",
+    "ETH",
+    "x402",
+    "remote MCP",
+    "read-only",
+    "AI agents"
+  ]
+}
