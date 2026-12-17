@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "postcapy",
+  "title": "Postcapy",
+  "description": "Hosted MCP server for drafting and scheduling social posts and reviewing analytics. The repository contains client integrations. The service requires a paid plan after a seven-day trial.",
+  "repoUrl": "https://github.com/AmberCodeApps/postcapy-agent",
+  "category": "communication-social",
+  "tags": ["social-media", "scheduling", "analytics"]
+}
