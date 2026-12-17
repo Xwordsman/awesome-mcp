@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "mcp-guard",
+  "title": "mcp-guard",
+  "description": "Offline scanner and sha256 pinner for poisoned MCP tool definitions: detects imperative hijack tags, credential reads, exfil parameters, recipient rewrites and encoded exfil; audits MCP client configs, compares tools for drift, and runs as a read-only MCP server (scan_tools, audit_config, diff_tool, capability_tiers).",
+  "repoUrl": "https://github.com/aidless/mcp-guard",
+  "category": "auth-security",
+  "tags": ["security", "mcp", "scanner", "prompt-injection", "tool-poisoning"],
+  "pypiPackage": "mcp-guard-scan"
+}
