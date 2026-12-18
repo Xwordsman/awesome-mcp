@@ -24,7 +24,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## Cloud & DevOps
 
-- [Checklane](https://awesome-mcp.com/en/servers/checklane) - Remote MCP server for Checklane at https://mcp\.checklane\.sh\. Read GitHub Actions runs, failed step logs, cache usage and spend, re-run failed jobs, cancel runs and open pull requests to move jobs to smaller runners\. [Source](https://github.com/checklane/mcp).
+- [Checklane](https://awesome-mcp.com/en/servers/checklane) - Read your GitHub Actions runs, failed step logs and per-step CPU and memory on Checklane\. Re-run failed jobs, cancel runs, check cache and billing, and open pull requests that move jobs to a smaller runner\. [Source](https://github.com/checklane/mcp).
 
 ## Contributing
 
