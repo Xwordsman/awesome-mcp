@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "checklane",
+  "title": "Checklane",
+  "description": "Remote MCP server for Checklane at https://mcp.checklane.sh. Read GitHub Actions runs, failed step logs, cache usage and spend, re-run failed jobs, cancel runs and open pull requests to move jobs to smaller runners.",
+  "repoUrl": "https://github.com/checklane/mcp",
+  "category": "cloud-devops",
+  "tags": [
+    "github-actions",
+    "ci-cd",
+    "devops",
+    "remote-mcp",
+    "streamable-http"
+  ]
+}
