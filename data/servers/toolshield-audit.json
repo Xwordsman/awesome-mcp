@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "toolshield-audit",
+  "title": "ToolShield Audit",
+  "description": "Deterministic MCP security scanner: audits tool poisoning, prompt injection, SSRF and schema issues; outputs JSON, Markdown and SARIF 2.1.0. Free static scanner plus paid LLM-written remediation reports. Available as remote HTTP MCP server and an npm CLI.",
+  "repoUrl": "https://github.com/lazarus426666/toolshield-audit",
+  "category": "auth-security",
+  "tags": ["security", "mcp", "scanner", "remote", "sarif", "prompt-injection", "supply-chain"],
+  "npmPackage": "toolshield-audit"
+}
