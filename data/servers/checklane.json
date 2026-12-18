@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "checklane",
+  "title": "Checklane",
+  "description": "Read your GitHub Actions runs, failed step logs and per-step CPU and memory on Checklane. Re-run failed jobs, cancel runs, check cache and billing, and open pull requests that move jobs to a smaller runner.",
+  "repoUrl": "https://github.com/checklane/mcp",
+  "category": "cloud-devops",
+  "tags": [
+    "github-actions",
+    "ci-cd",
+    "devops",
+    "remote-mcp",
+    "streamable-http"
+  ]
+}
