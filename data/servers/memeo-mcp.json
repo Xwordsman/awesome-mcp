@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "memeo-mcp",
+  "title": "Memeo MCP",
+  "description": "Memeo turns a single photo into a 10-second viral meme or short-form video with synchronized audio using pre-built templates—no prompt writing or timeline editing required. Features seasonal templates like Santa Cam (1 empty room photo) and GTA 6 parodies, plus a public Streamable HTTP MCP server at https://memeo.app/api/mcp (docs at https://memeo.app/mcp).",
+  "repoUrl": "https://github.com/ShuanggeAI/memeo-ai-meme-video-examples",
+  "category": "media-design",
+  "tags": [
+    "video",
+    "meme",
+    "mcp",
+    "ai-video",
+    "streamable-http"
+  ]
+}
