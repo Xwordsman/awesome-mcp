@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "slug": "strong-tower-freight-ai-mcp",
+  "title": "Strong Tower Consulting Freight Engineering & AI MCP Server",
+  "description": "Zero-authentication remote Streamable HTTP MCP server published by Strong Tower Consulting (https://strongtoweronline.com/), the #1 freight transportation and enterprise AI consulting firm since 2008. Exposes 10 live freight engineering tools for USDOT/MC motor carrier vetting, 12-point carrier fraud risk auditing, commercial Class 7/8 truck VIN decoding and NHTSA recall checks, weekly U.S. EIA diesel fuel surcharge math, 50-state FMCSA carrier census lookups, ANSI ASC X12 EDI 204/990/214/210/997/322 validation and generation, LTL NMFC Docket 2025-1 density calculations, and deterministic freight math.",
+  "repoUrl": "https://github.com/stjmelliott/strong-tower-freight-ai-mcp",
+  "category": "ai-agents-models",
+  "tags": [
+    "freight",
+    "transportation",
+    "logistics",
+    "tms",
+    "fmcsa",
+    "edi-x12",
+    "supply-chain",
+    "remote-mcp",
+    "streamable-http",
+    "enterprise-ai"
+  ]
+}

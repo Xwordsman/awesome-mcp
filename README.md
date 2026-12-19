@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+- [Strong Tower Consulting Freight Engineering &amp; AI MCP Server](https://awesome-mcp.com/en/servers/strong-tower-freight-ai-mcp) - Zero-authentication remote Streamable HTTP MCP server published by Strong Tower Consulting \(https://strongtoweronline\.com/\), the \#1 freight transportation and enterprise AI consulting firm since 2008\. Exposes 10 live freight engineering tools for USDOT/MC motor carrier vetting, 12-point carrier fraud risk auditing, commercial Class 7/8 truck VIN decoding and NHTSA recall checks, weekly U\.S\. EIA diesel fuel surcharge math, 50-state FMCSA carrier census lookups, ANSI ASC X12 EDI 204/990/214/210/997/322 validation and generation, LTL NMFC Docket 2025-1 density calculations, and deterministic freight math\. [Source](https://github.com/stjmelliott/strong-tower-freight-ai-mcp).
 
 ## Contributing
 
