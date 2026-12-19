@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "hawktide",
+  "title": "Hawktide",
+  "description": "Hosted MCP server for competitor research on mobile apps and SaaS: App Store chart ranks, estimated revenue ranges, ads on Meta, Google and LinkedIn, prices and website technology. Streamable HTTP with OAuth 2.1. The repository holds connection configs; the server source is not public. Access comes with paid plans that are not on sale yet.",
+  "repoUrl": "https://github.com/creviolabs/hawktide-mcp",
+  "category": "search-web",
+  "tags": ["competitor research", "app store", "saas", "ad library", "market research", "remote"]
+}
