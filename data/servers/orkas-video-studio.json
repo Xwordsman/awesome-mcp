@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "orkas-video-studio",
+  "title": "OrkasVideoStudio",
+  "description": "MIT-licensed video production toolkit with a local MCP server for composing, editing, previewing and rendering video projects. Optional media provider integrations have separate configuration.",
+  "repoUrl": "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/mcp",
+  "category": "media-design",
+  "tags": ["video", "editing", "rendering", "local"]
+}
