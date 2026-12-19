@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "clinko",
+  "title": "Clinko",
+  "description": "Remote Streamable HTTP MCP server with OAuth 2.1 that lets an AI client find people open to specific one-on-one conversations and exchange messages after both sides accept a friend request.",
+  "repoUrl": "https://github.com/billxfan/clinko-plugin",
+  "category": "communication-social",
+  "tags": [
+    "remote-mcp",
+    "oauth",
+    "networking",
+    "communication",
+    "streamable-http"
+  ]
+}
