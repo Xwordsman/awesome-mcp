@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "indian-opinion",
+  "title": "Indian Opinion",
+  "description": "Indian news briefs synthesised from 600+ outlets, with corroboration counts and how each outlet framed the story. Hosted remote MCP server: today's ranked India stories, brief search, one story's sources, and how a story developed. Public tools need no sign-in.",
+  "repoUrl": "https://github.com/IndianOpinion/mcp",
+  "category": "search-web",
+  "tags": [
+    "news",
+    "india",
+    "search",
+    "briefs",
+    "remote"
+  ]
+}
