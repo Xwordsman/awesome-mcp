@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "slug": "job-boards-data",
+  "title": "Job Boards Data: 18 Job Sites & ATS Tools",
+  "description": "18 read-only job-board and ATS tools for AI agents over one hosted MCPize endpoint, with no job-board login: search_stepstone_jobs, search_welcome_to_the_jungle_jobs, search_indeed_jobs, search_linkedin_jobs, search_jobicy_remote_jobs (Jobicy remote jobs with company, industry, location, level and a 0-100 opportunity score), search_themuse_jobs (The Muse job postings by category, location, company or level with titles, dates and apply links), search_remoteok_jobs, search_hiring_cafe_jobs and 10 more across France Travail, InfoJobs, Jobvite, Pinpoint, Caterer, Totaljobs, JazzHR, No Fluff Jobs, Personio and Teamtailor. Hosted remote endpoint https://job-boards-data.mcpize.run/mcp. Live on MCPize: Free 50 calls/month, Pro $9 for 544 calls, Business $29 for 1,753 calls.",
+  "repoUrl": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/job-boards-data",
+  "category": "search-web",
+  "tags": [
+    "job boards",
+    "jobs",
+    "job search",
+    "ats",
+    "jobicy",
+    "the muse",
+    "indeed",
+    "linkedin jobs",
+    "stepstone",
+    "remote jobs",
+    "mcpize"
+  ]
+}
