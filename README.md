@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+9 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,11 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Search & Web
+
+- [Job Boards Data: 18 Job Sites &amp; ATS Tools](https://awesome-mcp.com/en/servers/job-boards-data) - 18 read-only job-board and ATS tools for AI agents over one hosted MCPize endpoint, with no job-board login: search\_stepstone\_jobs, search\_welcome\_to\_the\_jungle\_jobs, search\_indeed\_jobs, search\_linkedin\_jobs, search\_jobicy\_remote\_jobs \(Jobicy remote jobs with company, industry, location, level and a 0-100 opportunity score\), search\_themuse\_jobs \(The Muse job postings by category, location, company or level with titles, dates and apply links\), search\_remoteok\_jobs, search\_hiring\_cafe\_jobs and 10 more across France Travail, InfoJobs, Jobvite, Pinpoint, Caterer, Totaljobs, JazzHR, No Fluff Jobs, Personio and Teamtailor\. Hosted remote endpoint https://job-boards-data\.mcpize\.run/mcp\. Live on MCPize: Free 50 calls/month, Pro $9 for 544 calls, Business $29 for 1,753 calls\. [Source](https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/job-boards-data).
+- [Remote Jobs &amp; ATS Data Intelligence](https://awesome-mcp.com/en/servers/jobs-data-intelligence) - 20 read-only job and ATS tools for AI agents over one hosted MCPize endpoint, with no job-board login: search\_ats\_jobs, get\_greenhouse\_jobs, get\_workday\_jobs, get\_icims\_jobs, get\_breezyhr\_jobs, search\_eures\_jobs, search\_reed\_jobs, search\_relocate\_me\_jobs, search\_cryptojobslist\_jobs, get\_weworkremotely\_jobs, search\_wellfound\_jobs, search\_yc\_jobs, search\_builtin\_jobs, search\_himalayas\_jobs, get\_cutshort\_jobs, search\_foundit\_jobs, search\_apec\_jobs, search\_kleinanzeigen\_jobs and search\_workingnomads\_jobs, plus search\_remote\_jobs \(seven remote boards including Jobicy, deduplicated, with country eligibility and visa-sponsorship fields\)\. The Muse job postings are a dedicated search\_themuse\_jobs tool in the companion Job Boards Data server\. Hosted remote endpoint https://jobs-data-intelligence\.mcpize\.run/mcp\. Live on MCPize: Free 50 calls/month, Pro $9 for 1,111 calls, Business $29 for 3,580 calls\. [Source](https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/jobs-data-intelligence).
 
 ## Contributing
 

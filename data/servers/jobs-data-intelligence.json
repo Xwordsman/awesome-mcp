@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "slug": "jobs-data-intelligence",
+  "title": "Remote Jobs & ATS Data Intelligence",
+  "description": "20 read-only job and ATS tools for AI agents over one hosted MCPize endpoint, with no job-board login: search_ats_jobs, get_greenhouse_jobs, get_workday_jobs, get_icims_jobs, get_breezyhr_jobs, search_eures_jobs, search_reed_jobs, search_relocate_me_jobs, search_cryptojobslist_jobs, get_weworkremotely_jobs, search_wellfound_jobs, search_yc_jobs, search_builtin_jobs, search_himalayas_jobs, get_cutshort_jobs, search_foundit_jobs, search_apec_jobs, search_kleinanzeigen_jobs and search_workingnomads_jobs, plus search_remote_jobs (seven remote boards including Jobicy, deduplicated, with country eligibility and visa-sponsorship fields). The Muse job postings are a dedicated search_themuse_jobs tool in the companion Job Boards Data server. Hosted remote endpoint https://jobs-data-intelligence.mcpize.run/mcp. Live on MCPize: Free 50 calls/month, Pro $9 for 1,111 calls, Business $29 for 3,580 calls.",
+  "repoUrl": "https://github.com/benthepythondev00/apify-web-data-mcp/tree/main/jobs-data-intelligence",
+  "category": "search-web",
+  "tags": [
+    "jobs",
+    "remote jobs",
+    "ats",
+    "job search",
+    "jobicy",
+    "greenhouse",
+    "workday",
+    "visa sponsorship",
+    "relocation jobs",
+    "mcpize"
+  ]
+}
