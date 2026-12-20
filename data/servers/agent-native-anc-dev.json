@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "agent-native-anc-dev",
+  "title": "Agent Native (anc.dev)",
+  "description": "Scores websites and CLI tools against the agent-native standard and serves its principles, spec text and leaderboards over MCP. auth: none; no account or API key.",
+  "repoUrl": "https://github.com/brettdavies/agentnative-site/tree/main/src/worker/mcp",
+  "category": "developer-tools",
+  "tags": ["agent-native", "website-audit", "cli", "scorecards", "developer-tools"]
+}
