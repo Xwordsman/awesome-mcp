@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "remynd-mcp",
+  "title": "ReMynd MCP Server",
+  "description": "ReMynd MCP server: give Claude, Codex and any MCP client a memory of your screen and calls. Runs locally inside the ReMynd app. History access is read-only, and history is stored on your computer by default.",
+  "repoUrl": "https://github.com/move37-com/remynd-mcp",
+  "category": "productivity-work",
+  "tags": ["memory", "productivity", "macos", "windows", "stdio"]
+}
