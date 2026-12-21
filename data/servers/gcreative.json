@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "gcreative",
+  "title": "gcreative (Google Flow, Flow Music, AI Studio, Pomelli)",
+  "description": "Unofficial command line tool and local MCP server for Google Flow (Veo 3.1 video, Nano Banana images), Flow Music (Lyria 4 songs), Google AI Studio Build apps and Pomelli marketing campaigns. It uses the user's own Google login, saved once from a Chrome window, instead of an API key. Not affiliated with Google.",
+  "repoUrl": "https://github.com/munirad7s/google-creative-cli",
+  "category": "media-design",
+  "tags": ["google-flow", "veo", "nano-banana", "flow-music", "lyria", "ai-studio", "pomelli", "ai-video", "ai-music"]
+}

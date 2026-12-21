@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Media & Design
+
+- [gcreative \(Google Flow, Flow Music, AI Studio, Pomelli\)](https://awesome-mcp.com/en/servers/gcreative) - Unofficial command line tool and local MCP server for Google Flow \(Veo 3\.1 video, Nano Banana images\), Flow Music \(Lyria 4 songs\), Google AI Studio Build apps and Pomelli marketing campaigns\. It uses the user's own Google login, saved once from a Chrome window, instead of an API key\. Not affiliated with Google\. [Source](https://github.com/munirad7s/google-creative-cli).
 
 ## Contributing
 
