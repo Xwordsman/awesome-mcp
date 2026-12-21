@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "slug": "docstar",
+  "title": "DocStar",
+  "description": "DocStar turns your product's API into published docs that your users' AI assistants can read and call.",
+  "repoUrl": "https://github.com/swayammaheshwari/docstar-mcp",
+  "category": "developer-tools",
+  "tags": [
+    "documentation",
+    "api"
+  ]
+}
