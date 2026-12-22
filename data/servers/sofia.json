@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "sofia",
+  "title": "Sofia",
+  "description": "Sofia helps small businesses draft and schedule social posts, reuse media from their library and review post performance. The hosted service requires a Sofia account.",
+  "repoUrl": "https://github.com/badjilounes/sofia-mcp",
+  "category": "communication-social",
+  "tags": ["social-media", "marketing", "publishing"]
+}
