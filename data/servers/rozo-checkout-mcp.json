@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "rozo-checkout-mcp",
+  "title": "ROZO Checkout",
+  "description": "Remote MCP server for previewing crypto payment options, creating a checkout order, and checking payment status for supported OpenRouter top-ups. The user completes payment in their wallet.",
+  "repoUrl": "https://github.com/RozoAI/rozo-checkout-mcp",
+  "category": "finance-crypto",
+  "tags": [
+    "payments",
+    "checkout",
+    "OpenRouter",
+    "stablecoins"
+  ]
+}
