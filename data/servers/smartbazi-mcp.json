@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "smartbazi-mcp",
+  "title": "SmartBaZi MCP",
+  "description": "Deterministic astronomical BaZi (Four Pillars of Destiny) stdio MCP server with exact 24 Solar Term cutoffs, True Solar Time, historical IANA DST, Hidden Stems, Ten Gods, 80-year Da Yun, and two-chart compatibility.",
+  "repoUrl": "https://github.com/mazycc/smartbazi-mcp",
+  "category": "productivity-work",
+  "tags": [
+    "bazi",
+    "astrology",
+    "calendar",
+    "stdio",
+    "typescript"
+  ]
+}
