@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "slug": "euler",
+  "title": "Euler",
+  "description": "Remote MCP server providing financials, company-reported KPIs, stock prices, peer valuation, fair value, score cards, revenue growth outlook, guidance, and earnings summaries for public SaaS companies.",
+  "repoUrl": "https://github.com/eulercapital/euler-mcp",
+  "category": "finance-crypto",
+  "tags": [
+    "saas",
+    "finance",
+    "financials",
+    "valuation",
+    "investing",
+    "stocks",
+    "benchmarks",
+    "kpis",
+    "remote-mcp"
+  ]
+}
