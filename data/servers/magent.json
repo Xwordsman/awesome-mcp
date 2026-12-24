@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "slug": "magent",
+  "title": "Magent",
+  "description": "844 cited clinical calculators and medical code lookup tools (ICD-10-CM, RxNorm, LOINC) for AI agents via MCP, available as a hosted Streamable HTTP endpoint or the @magentlab/mcp stdio client. Paid per call ($0.005 USDC on Base via x402). Not a medical device.",
+  "repoUrl": "https://github.com/Marciola/magent-mcp",
+  "category": "ai-agents-models",
+  "tags": ["healthcare", "clinical-calculators", "icd-10", "rxnorm", "loinc", "x402"],
+  "npmPackage": "@magentlab/mcp"
+}

@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -19,6 +19,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## AI, Agents & Models
 
+- [Magent](https://awesome-mcp.com/en/servers/magent) - 844 cited clinical calculators and medical code lookup tools \(ICD-10-CM, RxNorm, LOINC\) for AI agents via MCP, available as a hosted Streamable HTTP endpoint or the &#64;magentlab/mcp stdio client\. Paid per call \($0\.005 USDC on Base via x402\)\. Not a medical device\. [Source](https://github.com/Marciola/magent-mcp).
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
 
