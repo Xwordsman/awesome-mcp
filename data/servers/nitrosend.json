@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "nitrosend",
+  "title": "Nitrosend",
+  "description": "Build and send email campaigns, automated flows and transactional email, manage contacts and check analytics in a Nitrosend account. Hosted server with OAuth sign-in; this repository is an optional stdio bridge.",
+  "repoUrl": "https://github.com/nitrosend/mcp",
+  "category": "communication-social",
+  "tags": [
+    "email",
+    "email-marketing",
+    "transactional-email",
+    "marketing-automation"
+  ]
+}
