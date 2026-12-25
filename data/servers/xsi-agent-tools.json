@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "slug": "xsi-agent-tools",
+  "title": "XSI-AI x402 tools",
+  "description": "Remote MCP server (streamable HTTP, https://api.xsi-ai.com/mcp) and x402 trust infrastructure for AI agents: EU invoice-to-pay dossiers, product feed validation, supplier payment screening and preflight, e-invoice diagnostics, company verification and more. Quote first with a free HTTP 402 quote, pay per call in USDC on Base only on success. No account, no API key. Catalogue: https://xsi-ai.com/ and https://api.xsi-ai.com.",
+  "repoUrl": "https://github.com/xsi-hq/xsi-agent-tools",
+  "category": "finance-crypto",
+  "tags": [
+    "x402",
+    "mcp",
+    "ai agents",
+    "payments",
+    "usdc",
+    "base",
+    "e-invoicing",
+    "compliance"
+  ]
+}

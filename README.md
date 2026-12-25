@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Finance & Crypto
+
+- [XSI-AI x402 tools](https://awesome-mcp.com/en/servers/xsi-agent-tools) - Remote MCP server \(streamable HTTP, https://api\.xsi-ai\.com/mcp\) and x402 trust infrastructure for AI agents: EU invoice-to-pay dossiers, product feed validation, supplier payment screening and preflight, e-invoice diagnostics, company verification and more\. Quote first with a free HTTP 402 quote, pay per call in USDC on Base only on success\. No account, no API key\. Catalogue: https://xsi-ai\.com/ and https://api\.xsi-ai\.com\. [Source](https://github.com/xsi-hq/xsi-agent-tools).
 
 ## Contributing
 
