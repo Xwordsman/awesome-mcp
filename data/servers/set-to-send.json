@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "set-to-send",
+  "title": "Set to Send",
+  "description": "Set to Send lets AI assistants prepare Bluesky and Pinterest posts through a hosted MCP server with 11 tools (Streamable HTTP, API key). Claude, Cursor or Codex can draft a post and check its delivery, but nothing is published until the account owner approves that exact preview.",
+  "repoUrl": "https://github.com/SamWylde/settosend-mcp",
+  "category": "communication-social",
+  "tags": ["social-media", "bluesky", "pinterest", "scheduling"]
+}
