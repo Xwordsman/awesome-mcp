@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "matlack",
+  "title": "Matlack",
+  "description": "Hosted MCP server for proposal and PDF signature workflows. The public Matlack Claude plugin repository contains its connection configuration.",
+  "repoUrl": "https://github.com/ankurmans/matlack-claude-plugin",
+  "category": "productivity-work",
+  "tags": ["documents", "electronic-signatures"]
+}
