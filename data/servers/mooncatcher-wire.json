@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "slug": "mooncatcher-wire",
+  "title": "Mooncatcher Wire",
+  "description": "Free, keyless, read-only MCP endpoint (https://www.mooncatcherwire.com/mcp) for a live crypto news wire ranked by market impact, with a daily AI digest. Docs: https://www.mooncatcherwire.com/agents/",
+  "repoUrl": "https://github.com/TEA-Core/mooncatcherwire-mcp",
+  "category": "finance-crypto",
+  "tags": ["crypto", "news", "finance"]
+}
+
+
+
+
+
+
+
+
+
