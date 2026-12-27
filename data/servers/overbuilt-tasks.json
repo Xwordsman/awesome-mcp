@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "overbuilt-tasks",
+  "title": "Overbuilt Tasks",
+  "description": "Shared to-do list for people and AI agents, with atomic task claims over MCP. Remote streamable HTTP server at https://api.overbuilt.sh/tasks/v1/mcp with OAuth sign-in. Website: https://tasks.overbuilt.sh",
+  "repoUrl": "https://github.com/overbuilt-sh/overbuilt.sh",
+  "category": "productivity-work",
+  "tags": [
+    "tasks",
+    "todo",
+    "productivity",
+    "remote"
+  ]
+}

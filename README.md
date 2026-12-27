@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Productivity & Work
+
+- [Overbuilt Tasks](https://awesome-mcp.com/en/servers/overbuilt-tasks) - Shared to-do list for people and AI agents, with atomic task claims over MCP\. Remote streamable HTTP server at https://api\.overbuilt\.sh/tasks/v1/mcp with OAuth sign-in\. Website: https://tasks\.overbuilt\.sh [Source](https://github.com/overbuilt-sh/overbuilt.sh).
 
 ## Contributing
 
