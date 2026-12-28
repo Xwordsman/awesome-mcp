@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "overdrive-lab-agent",
+  "title": "Overdrive Lab Agent",
+  "description": "A hosted MCP server for drafting brand-specific social posts, preparing them for review, scheduling approved posts, and reading performance reports. The public Agent plan costs $24.99 USD per brand per month after a seven-day trial that requires a card.",
+  "repoUrl": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+  "category": "communication-social",
+  "tags": ["social-media", "content-planning"]
+}
