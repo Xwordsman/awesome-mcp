@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -20,6 +20,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 ## AI, Agents & Models
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
+- [QuoteMem](https://awesome-mcp.com/en/servers/quotemem) - Memory service for AI agents that runs on your computer\. Each memory keeps the exact quote it came from and its earlier versions, and you can ask it to forget a fact\. Needs a chat model API key\. [Source](https://github.com/QuoteMem/QuoteMem).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
 
 ## Contributing

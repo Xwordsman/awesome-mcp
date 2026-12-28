@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "quotemem",
+  "title": "QuoteMem",
+  "description": "Memory service for AI agents that runs on your computer. Each memory keeps the exact quote it came from and its earlier versions, and you can ask it to forget a fact. Needs a chat model API key.",
+  "repoUrl": "https://github.com/QuoteMem/QuoteMem",
+  "category": "ai-agents-models",
+  "tags": [
+    "memory",
+    "local-first",
+    "agent-memory"
+  ],
+  "npmPackage": "quotemem",
+  "pypiPackage": "quotemem"
+}
