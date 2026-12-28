@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "kylrix",
+  "title": "Kylrix",
+  "description": "Local-first workspace with an encrypted vault, scoped agent keys and persistent memory for AI agents over MCP, CLI and REST API.",
+  "repoUrl": "https://github.com/Kylrix/kylrix",
+  "category": "auth-security",
+  "tags": [
+    "secrets",
+    "memory",
+    "encrypted-vault",
+    "agent-keys"
+  ],
+  "npmPackage": "@kylrix/cli"
+}
