@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "apimaster-mcp",
+  "title": "APIMaster MCP",
+  "description": "An MCP connector for APIMaster image and video generation and checking existing generation jobs.",
+  "repoUrl": "https://github.com/apimaster-ai/apimaster-mcp",
+  "category": "media-design",
+  "tags": ["image-generation", "video-generation"]
+}
