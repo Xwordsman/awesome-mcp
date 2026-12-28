@@ -24,7 +24,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## Search & Web
 
-- [Shapers MCP](https://awesome-mcp.com/en/servers/shapers-mcp) - Discover engineers and research scientists through attributable public work across GitHub pull requests, OpenAlex and ORCID papers, USPTO patents, SBIR awards, and technical filings\. Serves a Streamable HTTP endpoint at https://mcp\.shapers\.si/mcp \(Official MCP Registry: si\.shapers/shapers\)\. [Source](https://github.com/Luca-Blight/shapers-mcp).
+- [Shapers MCP](https://awesome-mcp.com/en/servers/shapers-mcp) - Discover engineers and research scientists through attributable public work across GitHub pull requests, OpenAlex and ORCID papers, USPTO patents, SBIR awards, and technical filings\. Serves a Streamable HTTP endpoint at https://shapers\.si/mcp \(Official MCP Registry: si\.shapers/shapers\)\. [Source](https://github.com/Luca-Blight/shapers-mcp).
 
 ## Contributing
 
