@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "nene-video-mcp",
+  "title": "NENE Video MCP",
+  "description": "Zero-auth Streamable HTTP remote MCP server for creating 60fps motion graphics, storyboards, and preview visuals inside Claude, ChatGPT, and Cursor without API keys.",
+  "repoUrl": "https://github.com/tengbot/nene-video-mcp",
+  "category": "media-design",
+  "tags": ["media-design", "video", "motion-graphics", "remote-mcp"]
+}
