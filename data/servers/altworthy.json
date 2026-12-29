@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "altworthy",
+  "title": "Altworthy",
+  "description": "Find alternatives to Big Tech apps. Compare up to four services by owner, price and license, then follow the dated sources behind each fact.",
+  "repoUrl": "https://github.com/robertkeus/altworthy-mcp",
+  "category": "search-web",
+  "tags": ["software alternatives", "ownership", "research"]
+}
