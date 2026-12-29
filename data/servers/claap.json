@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "claap",
+  "title": "Claap",
+  "description": "Hosted Claap MCP server at https://api.claap.io/mcp (streamable HTTP, OAuth or API key): search and read meeting recordings, transcripts, deals, companies, contacts and emails, and update Claap data such as deals, contacts, views and folders. Published in the official MCP Registry as io.github.claap-app/claap.",
+  "repoUrl": "https://github.com/claap-app/claap-plugin",
+  "category": "productivity-work",
+  "tags": ["meetings", "transcripts", "sales", "crm", "remote"]
+}

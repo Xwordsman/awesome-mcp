@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -21,6 +21,10 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 - [Knowledge Graph Memory](https://awesome-mcp.com/en/servers/memory) - Store and retrieve entities, relations and observations in a persistent local knowledge graph\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/memory).
 - [Sequential Thinking](https://awesome-mcp.com/en/servers/sequential-thinking) - Organize problem solving into revisable, branching thought steps through an MCP tool\. [Source](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking).
+
+## Productivity & Work
+
+- [Claap](https://awesome-mcp.com/en/servers/claap) - Hosted Claap MCP server at https://api\.claap\.io/mcp \(streamable HTTP, OAuth or API key\): search and read meeting recordings, transcripts, deals, companies, contacts and emails, and update Claap data such as deals, contacts, views and folders\. Published in the official MCP Registry as io\.github\.claap-app/claap\. [Source](https://github.com/claap-app/claap-plugin).
 
 ## Contributing
 
