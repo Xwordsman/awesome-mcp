@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "libo-mcp",
+  "title": "Libo MCP",
+  "description": "A hosted MCP server for Chinese astrology. Cast BaZi, Zi Wei Dou Shu, Qi Men Dun Jia and Liu Yao charts, look up true solar time, and revisit saved charts and readings with a Libo account.",
+  "repoUrl": "https://github.com/AskKumptenchen/libo-mcp",
+  "category": "ai-agents-models",
+  "tags": ["chinese-astrology", "bazi", "four-pillars", "zi-wei-dou-shu", "qi-men-dun-jia", "liu-yao"]
+}
