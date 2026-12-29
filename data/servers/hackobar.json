@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "hackobar",
+  "title": "Hackobar",
+  "description": "AI news briefs and custom digests with original source links. Sign-in is currently limited to ChatGPT and requires a Hackobar Pro trial or US$5/month membership.",
+  "repoUrl": "https://github.com/janag0uda/hackobar-mcp",
+  "category": "search-web",
+  "tags": ["ai-news", "research", "digests"]
+}
