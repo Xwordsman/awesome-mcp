@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "astradesk",
+  "title": "AstraDesk",
+  "description": "Local stdio MCP server for inspecting and operating Windows applications in a child session while the main desktop keeps its own keyboard and pointer focus.",
+  "repoUrl": "https://github.com/Moresyl/AstraDesk",
+  "category": "developer-tools",
+  "tags": ["windows", "desktop-automation", "ui-automation", "stdio"]
+}
