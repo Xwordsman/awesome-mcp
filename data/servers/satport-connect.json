@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "satport-connect",
+  "title": "Satport Connect",
+  "description": "Find APIs for PDF table extraction, CSV checks, web evidence and dependency updates. The hosted MCP server offers free search, samples and price quotes. Paid reports use separate HTTP endpoints.",
+  "repoUrl": "https://github.com/algocracy-ai/satport-connect",
+  "category": "developer-tools",
+  "tags": ["api-discovery", "pdf", "table-extraction", "csv", "dependency-updates", "web-evidence", "x402"]
+}
