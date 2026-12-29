@@ -3,7 +3,7 @@
 
 [Browse the website](https://awesome-mcp.com/en) | [Contribute](CONTRIBUTING.md)
 
-7 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
+8 catalog records, grouped by category. This is a metadata snapshot, not an installation or security endorsement.
 
 No install commands, private submissions, credentials, synthetic metrics or unreviewed capability definitions are exported.
 
@@ -14,6 +14,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 - [Gemini Mcp 38d14e](https://awesome-mcp.com/en/servers/gemini-mcp-38d14e) - Google Gemini MCP - Use Google's visual, video and chat capabilities in your AI Assistant\. 14 tools, with setup config for Claude, Cursor and VS Code\. [Source](https://github.com/houtini-ai/gemini-mcp).
 - [Legivel](https://awesome-mcp.com/en/servers/legivel) - Markdown or saved templates in, typeset PDF out: tables, math, diagrams\. 100 free documents a month\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/mcp-community/legivel).
 - [Postbye](https://awesome-mcp.com/en/servers/postbye) - Postbye MCP server: cancellation letters, mailing addresses and how-to-cancel guides for 8,600\+ companies\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/postbye-team/postbye-mcp).
+- [Satport Connect](https://awesome-mcp.com/en/servers/satport-connect) - Find APIs for PDF table extraction, CSV checks, web evidence and dependency updates\. The hosted MCP server offers free search, samples and price quotes\. Paid reports use separate HTTP endpoints\. [Source](https://github.com/algocracy-ai/satport-connect).
 - [Singapore Proxy 89a96b](https://awesome-mcp.com/en/servers/singapore-proxy-89a96b) - A hosted MCP server that lets your AI agent browse the web as if it were on a Singapore mobile network\. Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/Xavierfok/singapore-proxy-mcp).
 - [Xhostd](https://awesome-mcp.com/en/servers/xhostd) - Agent-first hosting\. From Claude, Cursor, or Codex, your agent can create an app, push code, and deploy it to a live HTTPS URL, with managed… Setup config for Claude, Cursor and VS Code\. [Source](https://github.com/xhostd/xhostd-sdk).
 
