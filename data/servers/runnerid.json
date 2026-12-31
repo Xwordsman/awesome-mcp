@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "slug": "runnerid",
+  "title": "runnerID by Torchrunner",
+  "description": "runnerID by Torchrunner is cross-platform agent identity for AI browser agents: it logs the agent in, catches the code, keeps the session and asks the owner before anything risky.",
+  "repoUrl": "https://github.com/runnerid/runnerid-mcp",
+  "category": "auth-security",
+  "tags": ["agent-identity", "browser-automation", "remote-mcp"]
+}
+
+
+
