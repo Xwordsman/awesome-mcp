@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "slug": "sealroom",
+  "title": "Sealroom",
+  "description": "Hosted MCP server for sharing confidential documents through protected links, running data rooms, collecting e-signatures and seeing who read which page. Streamable HTTP with OAuth 2.1 or an API key. The repository holds connection configs; the server source is not public. Business plan; new teams get a 14-day trial with no card.",
+  "repoUrl": "https://github.com/sealroom/sealroom-mcp",
+  "category": "file-systems-docs",
+  "tags": [
+    "document sharing",
+    "data room",
+    "e-signature",
+    "analytics",
+    "remote"
+  ]
+}
