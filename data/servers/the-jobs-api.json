@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-jobs-api",
+  "title": "The Jobs API",
+  "description": "Search job postings by title and city, then open the original application link. Try it without an API key using a daily sample of 500 US jobs.",
+  "repoUrl": "https://github.com/thejobsapi/mcp-server",
+  "category": "search-web",
+  "tags": [
+    "jobs",
+    "job-search",
+    "employment"
+  ]
+}
