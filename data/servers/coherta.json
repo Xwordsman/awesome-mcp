@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "slug": "coherta",
+  "title": "Coherta",
+  "description": "Review B2B sales campaigns, lead lists and LinkedIn post engagement through a hosted MCP connection. Workspace access requires OAuth and a Coherta account with MCP access.",
+  "repoUrl": "https://github.com/Coherta/cursor",
+  "category": "communication-social",
+  "tags": [
+    "linkedin",
+    "sales",
+    "analytics"
+  ]
+}
