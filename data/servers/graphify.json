@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "slug": "graphify",
+  "title": "Graphify",
+  "description": "Turn codebases, documentation, SQL schemas, configurations, and PDFs into a queryable knowledge graph. Graphify documents a local MCP stdio server and a hosted HTTP MCP connection.",
+  "repoUrl": "https://github.com/Graphify-Labs/graphify",
+  "category": "developer-tools",
+  "tags": [
+    "knowledge-graph",
+    "codebase",
+    "developer-tools",
+    "mcp"
+  ]
+}
